@@ -1,0 +1,25 @@
+# Environments
+tf_210_env/
+tf_gpu_env/
+env/
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Models and Data
+*.h5
+*.keras
+dataset/
+dataset_clean/
+Data/
+reports/
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# Logs
+*.log
